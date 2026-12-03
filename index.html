@@ -19,6 +19,10 @@ button{margin-top:auto;background:#5b3df5;color:#fff;border:0;border-radius:99px
 section{padding:18px;margin:12px 0}h2{margin:0 0 8px;font-size:1.25rem}p,ul,ol{margin:6px 0}header{padding-top:8px}header h1{font-size:clamp(1.8rem,5vw,2.6rem)}
 .hero{max-height:300px}.video{max-width:520px;margin:auto}.card{padding:12px;line-height:1.4}.card h3{margin:2px 0;font-size:1rem}.ico{font-size:1.6rem}button{padding:6px}.card button{margin-top:auto}
 @media(min-width:700px){.card{font-size:.9rem}}
+nav,main,header{max-width:none;padding-left:4vw;padding-right:4vw}
+.hero{width:100%;max-height:none;height:clamp(220px,45vh,460px)}
+.video{max-width:none}
+@media(min-width:900px){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}main>*{grid-column:1/-1;margin:0}main>section:nth-of-type(-n+2){grid-column:auto}.video{aspect-ratio:16/9}main>section:nth-of-type(4),main>section:nth-of-type(5){grid-column:auto}.card{font-size:.9rem}.grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.two .grid{grid-template-columns:auto 1fr;align-items:center}}
 </style></head><body>
 <div class="warn">Projet scolaire e-business (EPHEC) – démonstration, aucun paiement n'est effectué.</div>
 <nav><img src="logo.svg" alt="Campus"></nav>
