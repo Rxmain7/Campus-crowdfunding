@@ -1,35 +1,37 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Campus – Crowdfunding (projet scolaire)</title>
+<title>Campus – Crowdfunding (projet scolaire)</title><link rel="icon" href="logo.svg">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#1d1d2b;background:#f6f6fb;line-height:1.6}
-.warn{background:#fff3cd;text-align:center;padding:8px 16px;font-size:14px}
-header{background:#3b32a8;color:#fff;padding:56px 20px;text-align:center}header h1{font-size:2.4rem;margin:0}
-main{max-width:860px;margin:auto;padding:20px}
-section{background:#fff;border-radius:12px;padding:24px;margin:20px 0}h2{margin-top:0;color:#3b32a8}
+*{box-sizing:border-box}body{margin:0;font-family:ui-rounded,system-ui,sans-serif;color:#1b1638;background:#faf9ff;line-height:1.6}
+.warn{background:#ffd23f;text-align:center;padding:6px 16px;font-size:13px}
+nav,main,header{max-width:900px;margin:auto;padding:16px 20px}nav img{height:44px;display:block}
+header{text-align:center;padding-top:40px}header h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0}
+section{background:#fff;border:1px solid #eae7fb;border-radius:24px;padding:28px;margin:20px 0}h2{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{border:1px solid #ddddee;border-radius:10px;padding:16px;display:flex;flex-direction:column}
-button{margin-top:auto;background:#3b32a8;color:#fff;border:0;border-radius:8px;padding:10px;cursor:pointer}
-.bar{height:14px;background:#e5e5f2;border-radius:9px}
-.hero{width:100%;max-height:420px;object-fit:cover;border-radius:12px;background:#ddddf5;display:block;margin-top:20px}
-.pie{width:200px;height:200px;border-radius:50%;margin:auto;background:conic-gradient(#3b32a8 0 50%,#7c6ee6 50% 70%,#f2a33c 70% 90%,#9aa0b5 90%)}
-.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}.ico{font-size:3rem;text-align:center}
-.video{aspect-ratio:16/9;background:#1d1d2b;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:10px;text-align:center;padding:16px}
+.card{background:#f1eeff;border-radius:20px;padding:18px;display:flex;flex-direction:column}
+button{margin-top:auto;background:#5b3df5;color:#fff;border:0;border-radius:99px;padding:11px;font:inherit;font-weight:700;cursor:pointer}
+.bar{height:14px;background:#eae7fb;border-radius:9px}
+.hero{width:100%;max-height:420px;object-fit:cover;border-radius:24px;background:#eae7fb;display:block}
+.pie{width:200px;height:200px;border-radius:50%;margin:auto;background:conic-gradient(#5b3df5 0 50%,#ff7a59 50% 70%,#ffd23f 70% 90%,#b9b4d6 90%)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}.ico{font-size:2.6rem}
+.video{aspect-ratio:16/9;background:#1b1638;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:16px;text-align:center;padding:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.two .grid{grid-template-columns:1fr}.pie{width:130px;height:130px}
+section{padding:18px;margin:12px 0}h2{margin:0 0 8px;font-size:1.25rem}p,ul,ol{margin:6px 0}header{padding-top:8px}header h1{font-size:clamp(1.8rem,5vw,2.6rem)}
+.hero{max-height:300px}.video{max-width:520px;margin:auto}.card{padding:12px;line-height:1.4}.card h3{margin:2px 0;font-size:1rem}.ico{font-size:1.6rem}button{padding:6px}.card button{margin-top:auto}
+@media(min-width:700px){.card{font-size:.9rem}}
 </style></head><body>
 <div class="warn">Projet scolaire e-business (EPHEC) – démonstration, aucun paiement n'est effectué.</div>
-<header><h1>Campus</h1><p>Sors de ton kot, ton campus t'attend !</p></header>
+<nav><img src="logo.svg" alt="Campus"></nav>
+<header><h1>Sors de ton kot,<br>ton campus t'attend !</h1><p>Les soirées, les cercles et les bons plans près de chez toi, au même endroit.</p></header>
 <main>
 <img class="hero" src="photo.jpg" alt="[Photo principale à ajouter : photo.jpg]">
 <section><h2>Notre vidéo</h2><div class="video">▶ Vidéo de l'équipe (1 min à 1 min 30) à insérer ici</div></section>
-<section><h2>Notre histoire</h2><p>Jeudi soir. Tu apprends le lendemain qu'il y avait une super soirée à deux rues de ton kot. L'info était perdue dans un groupe que tu ne suis pas. Campus est né de cette idée : rassembler au même endroit ce qui fait vivre un campus.</p></section>
+<section><h2>Notre histoire</h2><p>Jeudi soir. Tu apprends le lendemain qu'il y avait une super soirée à deux rues de ton kot. L'info était perdue dans un groupe que tu ne suis pas. Campus est né de cette idée : rassembler au même endroit ce qui fait vivre un campus.</p><p>Les infos sont éparpillées partout. Tu rates des soirées, les cercles peinent à te toucher et les commerces du coin aussi.</p><p>Tu vois ce qui se passe et tu prends ta place, grâce à un agenda avec billetterie. Nous prévoyons un lancement sur un seul campus avec 3 à 5 cercles pilotes, pour tester avant de grandir.</p></section>
 <section><h2>Objectif de la campagne</h2><p><strong>0 € récoltés</strong> sur 3 000 € (premier palier)</p><div class="bar"></div></section>
-<section><h2>Le problème</h2><p>Les événements, les cercles et les offres des commerces sont dispersés. Les étudiants ratent des infos, les cercles peinent à toucher leur public et les commerces à atteindre les étudiants.</p></section>
-<section><h2>Notre solution</h2><p>Une plateforme qui commence simplement : un agenda des événements avec billetterie. Nous prévoyons un lancement sur un seul campus avec 3 à 5 cercles pilotes, pour tester avant de grandir.</p></section>
 <section><h2>Qui sommes-nous ?</h2><p>Une équipe de quatre étudiants en e-business à l'EPHEC.</p></section>
 <section><h2>Notre impact</h2><p>Campus vise à contribuer à l'ODD 8 en aidant les commerces locaux à toucher les étudiants, et à l'ODD 11 en renforçant la vie locale autour du campus.</p></section>
-<section><h2>Nos paliers</h2><ul><li><strong>3 000 € :</strong> premier prototype (agenda et billetterie)</li><li><strong>5 000 € :</strong> lancement avec les cercles pilotes et communication</li><li><strong>8 000 € :</strong> amélioration de l'application et préparation d'un deuxième campus</li></ul></section>
-<section><h2>Utilisation des 5 000 € (deuxième palier)</h2><div class="grid"><div class="pie" role="img" aria-label="Répartition du budget"></div><ul style="list-style:none;padding:0">
-<li><span class="dot" style="background:#3b32a8"></span>Prototype : 2 500 € (50 %)</li><li><span class="dot" style="background:#7c6ee6"></span>Hébergement et outils : 1 000 € (20 %)</li><li><span class="dot" style="background:#f2a33c"></span>Communication : 1 000 € (20 %)</li><li><span class="dot" style="background:#9aa0b5"></span>Contreparties, frais et imprévus : 500 € (10 %)</li></ul></div></section>
+<section><div class="two"><div><h2>Nos paliers</h2><ul><li><strong>3 000 € :</strong> premier prototype (agenda et billetterie)</li><li><strong>5 000 € :</strong> lancement avec les cercles pilotes et communication</li><li><strong>8 000 € :</strong> amélioration de l'application et préparation d'un deuxième campus</li></ul></div><div><h2>Budget (palier 5 000 €)</h2><div class="grid"><div class="pie" role="img" aria-label="Répartition du budget"></div><ul style="list-style:none;padding:0">
+<li><span class="dot" style="background:#5b3df5"></span>Prototype : 2 500 € (50 %)</li><li><span class="dot" style="background:#ff7a59"></span>Hébergement et outils : 1 000 € (20 %)</li><li><span class="dot" style="background:#ffd23f"></span>Communication : 1 000 € (20 %)</li><li><span class="dot" style="background:#b9b4d6"></span>Contreparties, frais et imprévus : 500 € (10 %)</li></ul></div></div></div></section>
 <section><h2>Contreparties</h2><div class="grid">
 <div class="card"><div class="ico">👏</div><h3>3 € – Merci</h3><p>Un merci sur notre page de soutiens.</p><small>Illimité</small><button>Contribuer</button></div>
 <div class="card"><div class="ico">📣</div><h3>10 € – Supporter</h3><p>Merci sur la page et les réseaux + 2 stickers.</p><small>Illimité</small><button>Contribuer</button></div>
