@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100" role="img" aria-label="Campus">
-<rect x="4" y="4" width="92" height="92" rx="26" fill="#5b3df5"/>
-<path d="M50 29 L72 66 L28 66 Z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
-<circle cx="50" cy="29" r="10" fill="#ffd23f"/><circle cx="72" cy="66" r="10" fill="#fff"/><circle cx="28" cy="66" r="10" fill="#ff7a59"/>
-<text x="114" y="68" font-family="Arial Rounded MT Bold, Nunito, Arial, sans-serif" font-size="54" font-weight="800" fill="#1b1638">campus</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 44"><g transform="rotate(-5 22 22)"><rect x="4" y="4" width="36" height="36" rx="11" fill="#147d59"/><g transform="translate(9 9)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16-2v3a5 5 0 0 1-5 5H8l-4 3v-6"/><path d="M8 11h8M8 15h5"/></g></g><text x="50" y="31" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.5" fill="#172a25">campus<tspan fill="#82ab22">.</tspan></text></svg>

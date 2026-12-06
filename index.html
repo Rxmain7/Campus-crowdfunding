@@ -2,19 +2,20 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Campus – Crowdfunding (projet scolaire)</title><link rel="icon" href="logo.svg">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:ui-rounded,system-ui,sans-serif;color:#1b1638;background:#faf9ff;line-height:1.6}
-.warn{background:#ffd23f;text-align:center;padding:6px 16px;font-size:13px}
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@700;800&display=swap");
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:#172a25;background:#f5f7f3;line-height:1.6}
+.warn{background:#d8f56c;text-align:center;padding:6px 16px;font-size:13px}
 nav,main,header{max-width:900px;margin:auto;padding:16px 20px}nav img{height:44px;display:block}
 header{text-align:center;padding-top:40px}header h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0}
-section{background:#fff;border:1px solid #eae7fb;border-radius:24px;padding:28px;margin:20px 0}h2{margin-top:0}
+section{background:#fff;border:1px solid #e4e9e3;border-radius:24px;padding:28px;margin:20px 0}h2{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:#f1eeff;border-radius:20px;padding:18px;display:flex;flex-direction:column}
-button{margin-top:auto;background:#5b3df5;color:#fff;border:0;border-radius:99px;padding:11px;font:inherit;font-weight:700;cursor:pointer}
-.bar{height:14px;background:#eae7fb;border-radius:9px}
-.hero{width:100%;max-height:420px;object-fit:cover;border-radius:24px;background:#eae7fb;display:block}
-.pie{width:200px;height:200px;border-radius:50%;margin:auto;background:conic-gradient(#5b3df5 0 60%,#ff7a59 60% 73.3%,#ffd23f 73.3% 83.3%,#2bb3a3 83.3% 93%,#b9b4d6 93%)}
+.card{background:#e8f3e8;border-radius:20px;padding:18px;display:flex;flex-direction:column}
+button{margin-top:auto;background:#147d59;color:#fff;border:0;border-radius:99px;padding:11px;font:inherit;font-weight:700;cursor:pointer}
+.bar{height:14px;background:#e4e9e3;border-radius:9px}
+.hero{width:100%;max-height:420px;object-fit:cover;border-radius:24px;background:#e4e9e3;display:block}
+.pie{width:200px;height:200px;border-radius:50%;margin:auto;background:conic-gradient(#147d59 0 60%,#82ab22 60% 73.3%,#d8f56c 73.3% 83.3%,#2bb3a3 83.3% 93%,#b5c8ae 93%)}
 .dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}.ico{font-size:2.6rem}
-.video{aspect-ratio:16/9;background:#1b1638;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:16px;text-align:center;padding:16px}
+.video{aspect-ratio:16/9;background:#172a25;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:16px;text-align:center;padding:16px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.two .grid{grid-template-columns:1fr}.pie{width:130px;height:130px}
 section{padding:18px;margin:12px 0}h2{margin:0 0 8px;font-size:1.25rem}p,ul,ol{margin:6px 0}header{padding-top:8px}header h1{font-size:clamp(1.8rem,5vw,2.6rem)}
 .hero{max-height:300px}.video{max-width:520px;margin:auto}.card{padding:12px;line-height:1.4}.card h3{margin:2px 0;font-size:1rem}.ico{font-size:1.6rem}button{padding:6px}.card button{margin-top:auto}
@@ -22,20 +23,30 @@ section{padding:18px;margin:12px 0}h2{margin:0 0 8px;font-size:1.25rem}p,ul,ol{m
 nav,main,header{max-width:none;padding-left:4vw;padding-right:4vw}
 .hero{width:100%;max-height:none;height:clamp(220px,45vh,460px)}
 .video{max-width:none}
-@media(min-width:900px){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}main>*{grid-column:1/-1;margin:0}main>section:nth-of-type(-n+2){grid-column:auto}.video{aspect-ratio:16/9}main>section:nth-of-type(4),main>section:nth-of-type(5){grid-column:auto}.card{font-size:.9rem}.grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.two .grid{grid-template-columns:auto 1fr;align-items:center}}
+@media(min-width:900px){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}main>*{grid-column:1/-1;margin:0}.video{aspect-ratio:16/9}.card{font-size:.9rem}.grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.two .grid{grid-template-columns:auto 1fr;align-items:center}}
+h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;letter-spacing:-.03em}.warn{color:#172a25}.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.feat div{background:#f5f7f3;border-radius:14px;padding:10px}.feat b{display:block}.feat span{font-size:.85rem;color:#4d5f57}.cta{display:inline-block;margin-top:8px;background:#d8f56c;color:#153d31;font-weight:800;padding:10px 18px;border-radius:12px;text-decoration:none}details{border-bottom:1px solid #e4e9e3;padding:8px 0}summary{font-weight:700;cursor:pointer}details p{color:#4d5f57}@media(min-width:900px){main>section.half{grid-column:auto}}
+@media(min-width:900px){.feat{grid-template-columns:repeat(3,1fr)}}
 </style></head><body>
 <div class="warn">Projet scolaire e-business (EPHEC) – démonstration, aucun paiement n'est effectué.</div>
 <nav><img src="logo.svg" alt="Campus"></nav>
 <header><h1>Aide-nous à lancer Campus,<br>ne rate plus rien !</h1><p>Les soirées, les cercles et les bons plans près de chez toi, au même endroit.</p></header>
 <main>
 <img class="hero" src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?fm=jpg&q=80&w=1200&fit=max" alt="Des personnes qui rient lors d'une soirée"><p style="font-size:11px;text-align:right">Photo d'illustration : <a href="https://unsplash.com/photos/laughing-people-in-party-fIHozNWfcvs">Samantha Gades / Unsplash</a></p>
-<section><h2>Notre vidéo</h2><div class="video">▶ Vidéo de l'équipe (1 min à 1 min 30) à insérer ici</div></section>
-<section><h2>Notre histoire</h2><p>Jeudi soir. Tu apprends le lendemain qu'il y avait une super soirée à deux rues de ton kot. L'info était perdue dans un groupe que tu ne suis pas. Campus est né de cette idée : rassembler au même endroit ce qui fait vivre un campus.</p><p>Les infos sont éparpillées partout. Tu rates des soirées, les cercles peinent à te toucher et les commerces du coin aussi.</p><p>Tu vois ce qui se passe et tu prends ta place, grâce à un agenda avec billetterie. Nous prévoyons un lancement sur un seul campus avec 3 à 5 cercles pilotes, pour tester avant de grandir.</p></section>
+<section class="half"><h2>Notre vidéo</h2><div class="video">▶ Vidéo de l'équipe (1 min à 1 min 30) à insérer ici</div></section>
+<section class="half"><h2>Notre histoire</h2><p>Jeudi soir. Tu apprends le lendemain qu'il y avait une super soirée à deux rues de ton kot. L'info était perdue dans un groupe que tu ne suis pas. Campus est né de cette idée : rassembler au même endroit ce qui fait vivre un campus.</p><p>Les infos sont éparpillées partout. Tu rates des soirées, les cercles peinent à te toucher et les commerces du coin aussi.</p><p>Tu vois ce qui se passe et tu prends ta place, grâce à un agenda avec billetterie. Nous prévoyons un lancement sur un seul campus avec 3 à 5 cercles pilotes, pour tester avant de grandir.</p></section>
 <section><h2>Objectif de la campagne</h2><p><strong>0 € récoltés</strong> sur 3 000 € (premier palier)</p><div class="bar"></div><p><strong>Durée : 3 semaines.</strong> C'est tout ou rien : si les 3 000 € ne sont pas atteints, chaque contributeur est remboursé.</p></section>
-<section><h2>Qui sommes-nous ?</h2><p>Une équipe de quatre étudiants en e-business à l'EPHEC.</p></section>
-<section><h2>Notre impact</h2><p>Campus vise à contribuer à l'ODD 8 en aidant les commerces locaux à toucher les étudiants, et à l'ODD 11 en renforçant la vie locale autour du campus.</p></section>
+<section><h2>Le produit : tout ton campus dans une seule appli</h2><div class="feat">
+<div><b>💬 Messages</b><span>Discute avec tes amis et les groupes de cercles, partage un événement en un clic.</span></div>
+<div><b>🧭 Découvrir</b><span>Soirées, sport, études, culture : tout ce qui se passe près de toi, en liste ou sur une carte.</span></div>
+<div><b>🎟️ Billetterie</b><span>Réserve ta place et retrouve tes billets au même endroit.</span></div>
+<div><b>👥 Cercles</b><span>Suis tes cercles, leurs actus et leurs événements. Les responsables gèrent membres, cotisations et sponsors.</span></div>
+<div><b>🏷️ Bons plans</b><span>Des offres étudiantes de commerces du coin, et un espace pour que ceux-ci touchent les étudiants.</span></div>
+<div><b>📸 Moments</b><span>Un fil pour partager la vie du campus.</span></div></div>
+<p>Notre maquette est déjà cliquable (données fictives, aucun vrai paiement). <a class="cta" href="demo.html">Essayer la démo →</a></p></section>
+<section class="half"><h2>Qui sommes-nous ?</h2><p>Une équipe de quatre étudiants en e-business à l'EPHEC.</p></section>
+<section class="half"><h2>Notre impact</h2><p>Campus vise à contribuer à l'ODD 8 en aidant les commerces locaux à toucher les étudiants, et à l'ODD 11 en renforçant la vie locale autour du campus.</p></section>
 <section><div class="two"><div><h2>Nos paliers</h2><ul><li><strong>3 000 € :</strong> premier prototype (agenda et billetterie)</li><li><strong>5 000 € :</strong> lancement avec les cercles pilotes et communication</li><li><strong>8 000 € :</strong> amélioration de l'application et préparation d'un deuxième campus</li></ul></div><div><h2>Budget (objectif 3 000 €)</h2><div class="grid"><div class="pie" role="img" aria-label="Répartition du budget"></div><ul style="list-style:none;padding:0">
-<li><span class="dot" style="background:#5b3df5"></span>Prototype : 1 800 € (60 %)</li><li><span class="dot" style="background:#ff7a59"></span>Communication : 400 € (13 %)</li><li><span class="dot" style="background:#ffd23f"></span>Hébergement et outils : 300 € (10 %)</li><li><span class="dot" style="background:#2bb3a3"></span>Commission de la plateforme (8 % + TVA) : 290 € (10 %)</li><li><span class="dot" style="background:#b9b4d6"></span>Contreparties et imprévus : 210 € (7 %)</li></ul></div></div></div></section>
+<li><span class="dot" style="background:#147d59"></span>Prototype : 1 800 € (60 %)</li><li><span class="dot" style="background:#82ab22"></span>Communication : 400 € (13 %)</li><li><span class="dot" style="background:#d8f56c"></span>Hébergement et outils : 300 € (10 %)</li><li><span class="dot" style="background:#2bb3a3"></span>Commission de la plateforme (8 % + TVA) : 290 € (10 %)</li><li><span class="dot" style="background:#b5c8ae"></span>Contreparties et imprévus : 210 € (7 %)</li></ul></div></div></div></section>
 <section><h2>Contreparties</h2><div class="grid">
 <div class="card"><div class="ico">👏</div><h3>3 € – Merci</h3><p>Un merci sur notre page de soutiens.</p><small>Illimité</small><button>Contribuer</button></div>
 <div class="card"><div class="ico">📣</div><h3>10 € – Supporter</h3><p>Merci sur la page et les réseaux + 2 stickers.</p><small>Illimité</small><button>Contribuer</button></div>
@@ -48,6 +59,11 @@ nav,main,header{max-width:none;padding-left:4vw;padding-right:4vw}
 <div class="card"><div class="ico">🏆</div><h3>500 € – Grand sponsor</h3><p>Soirée de lancement à ton nom + 6 mois de visibilité.</p><small>1 disponible</small><button>Contribuer</button></div>
 </div></section>
 <section><h2>Quand ?</h2><ol><li>Début 2027 : interroger étudiants et cercles</li><li>Printemps 2027 : prototype</li><li>Rentrée 2027 : test avec 3 à 5 cercles sur un campus</li><li>Fin 2027 : continuer, ajuster, changer ou arrêter</li></ol></section>
+<section><h2>Questions fréquentes</h2>
+<details><summary>Mon argent est-il en sécurité ?</summary><p>Oui : c'est du tout ou rien. Si l'objectif de 3 000 € n'est pas atteint en 3 semaines, tout le monde est remboursé.</p></details>
+<details><summary>Campus sera-t-il gratuit pour les étudiants ?</summary><p>L'accès de base est prévu gratuit. Les revenus viendraient des services pour les cercles et les commerces, des commissions et des offres sponsorisées.</p></details>
+<details><summary>Où Campus sera-t-il lancé ?</summary><p>Sur un seul campus d'abord, avec 3 à 5 cercles pilotes, avant de s'étendre à d'autres campus.</p></details>
+<details><summary>Que se passe-t-il si on dépasse l'objectif ?</summary><p>Les paliers à 5 000 € et 8 000 € financent le lancement avec les cercles pilotes, puis un deuxième campus.</p></details></section>
 </main>
 <script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>alert("Démonstration : aucun paiement n'est effectué."))</script>
 </body></html>
